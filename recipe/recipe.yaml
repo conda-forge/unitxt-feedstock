@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.26.10"
+  version: "1.27.0"
 
 package:
   name: unitxt
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/u/unitxt/unitxt-${{ version }}.tar.gz
-  sha256: f588045669c222a02ed703386aad8b02d0d41aa87a0122a06182e7623fad4ec2
+  sha256: 89b138b54efc35a957a1766b463fb50d2cc050da50c201db1b09493076c5e90c
 
 build:
   number: 0
